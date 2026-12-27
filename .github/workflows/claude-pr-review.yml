@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   review:
-    uses: jedwards1230/release-workflows/.github/workflows/claude-pr-review.yml@ba35e100f83d7276cf4cf519ae89bb0597fca04c # v1.13.1
+    uses: jedwards1230/release-workflows/.github/workflows/claude-pr-review.yml@b5edd0ff0f20bd35f05d17d2f7209b074e60e8f1 # v1.15.0
     secrets:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }} # preferred (subscription)
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }} # fallback (metered API)
